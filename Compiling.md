@@ -11,9 +11,16 @@ sudo apt-get install -y build-essential cmake libcurl4-openssl-dev pkg-config li
 
 PS: This list has been created based on Ubuntu 20.04 LTS, In case any of any other OS, please refer to your distribution to find the corresponding package names.
 
-2. Compile Libraries
+2. Clone Project
 
 ```bash
+git clone --recurse-submodules https://github.com/voiceip/tinyphone.git
+```
+
+3. Compile Libraries
+
+```bash
+
 pushd lib/cryptopp/
 make
 sudo make install
@@ -36,7 +43,7 @@ popd
 
 ```
 
-3. Compile Tinyphone
+4. Compile Tinyphone
 
 
 ```bash
@@ -47,7 +54,7 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 ```
 
-4. Run tinyphone!
+5. Run tinyphone!
 
 ```bash
 chmod +x ./tinyphone
