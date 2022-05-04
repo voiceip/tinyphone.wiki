@@ -1,11 +1,15 @@
 # Building on Ubuntu
 
+
+
 1.  Install the dependent packages
 
 ```bash
 sudo apt-get update
 sudo apt-get install -y build-essential cmake libcurl4-openssl-dev pkg-config libboost1.71-all-dev libasound-dev
 ```
+
+PS: This list has been created based on Ubuntu 20.04 LTS, In case any of any other OS, please refer to your distribution to find the corresponding package names.
 
 2. Compile Libraries
 
