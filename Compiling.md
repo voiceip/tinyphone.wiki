@@ -15,6 +15,7 @@ PS: This list has been created based on Ubuntu 20.04 LTS, In case any of any oth
 
 ```bash
 git clone --recurse-submodules https://github.com/voiceip/tinyphone.git
+cd tinyphone
 ```
 
 3. Compile Libraries
