@@ -63,7 +63,7 @@ chmod +x ./tinyphone
 ```
 
 
-# Instructions for Building on Windows
+# Building on Windows
 
 **Boost Libraries**
 You must have boost libraries installed on your system. Incase you don't have you can either download the [sources](https://www.boost.org/users/download/) and build it, or install a precompiled binaries from [here](https://sourceforge.net/projects/boost/files/boost-binaries/).
